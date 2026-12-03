@@ -1,0 +1,22 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Node and Expo
+node_modules/
+dist/
+.expo/
+.expo-shared/
+coverage/
+
+# System files
+.DS_Store
+Thumbs.db
